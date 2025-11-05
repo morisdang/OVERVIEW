@@ -26,10 +26,5 @@
 - Facebook: [facebook.com/Hiammoris/](https://www.facebook.com/Hiammoris/)  
 - GitHub Issues / Pull Requests: Feel free to open one in any repo!  
 - (Optional: add LinkedIn / email if you want)
-
-## 📈 GitHub Stats & Badges  
-<!-- You can insert GitHub profile stats, top languages, etc. using markdown badges or GitHub Readme widgets -->
-Top Languages: Python, Golang, Java ...
-
 ---
 
